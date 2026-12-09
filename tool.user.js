@@ -165,14 +165,4 @@ let _0x0108=0;for(const _0x0109 in _0x000f.hits)_0x0108+=_0x000f.hits[_0x0109];l
 function _0x010c(){const _0x010d=_0x00c3.classList.contains("\x6f\x70\x65\x6e");if(!_0x010d){_0x00c0.style.top="";_0x00c3.style.maxHeight="";return;}
 const _0x010e=window.innerHeight;const _0x010f=44,_0x0110=8,_0x0111=8;const _0x0112=Math.max(160,_0x010e-_0x010f-_0x0110-_0x0111*2);_0x00c3.style.maxHeight=_0x0112+"\x70\x78";const _0x0113=Math.min(_0x00c3.scrollHeight+2,_0x0112);const _0x0114=Math.max(_0x0111,Math.min(_0x010e*0.4,_0x010e-(_0x010f+_0x0110+_0x0113)-_0x0111));_0x00c0.style.top=_0x0114+"\x70\x78";}
 _0x00c7.onclick=()=>{_0x0001.enabled=!_0x0001.enabled;_0x0008();_0x0103();};_0x00c1.onclick=()=>{const _0x0115=!_0x00c3.classList.contains("\x6f\x70\x65\x6e");_0x00c3.classList.toggle("\x6f\x70\x65\x6e",_0x0115);_0x00c1.classList.toggle("\x6f\x70\x65\x6e",_0x0115);_0x0103();requestAnimationFrame(_0x010c);};window.addEventListener("\x72\x65\x73\x69\x7a\x65",()=>{if(_0x00c3.classList.contains("\x6f\x70\x65\x6e"))_0x010c();});["\x74\x6f\x75\x63\x68\x73\x74\x61\x72\x74","\x74\x6f\x75\x63\x68\x6d\x6f\x76\x65","\x74\x6f\x75\x63\x68\x65\x6e\x64","\x70\x6f\x69\x6e\x74\x65\x72\x64\x6f\x77\x6e","\x70\x6f\x69\x6e\x74\x65\x72\x6d\x6f\x76\x65","\x70\x6f\x69\x6e\x74\x65\x72\x75\x70","\x6d\x6f\x75\x73\x65\x64\x6f\x77\x6e","\x63\x6c\x69\x63\x6b"].forEach((_0x0116)=>_0x00c0.addEventListener(_0x0116,(_0x0117)=>_0x0117.stopPropagation(),false));document.body.appendChild(_0x00c0);setInterval(()=>{if(_0x00c3.classList.contains("\x6f\x70\x65\x6e"))_0x0103();},1000);_0x0103();}
-if(document.readyState==="\x6c\x6f\x61\x64\x69\x6e\x67"){document.addEventListener("\x44\x4f\x4d\x43\x6f\x6e\x74\x65\x6e\x74\x4c\x6f\x61\x64\x65\x64",_0x00be);}else{_0x00be();}};const _0x0118=document.createElement("\x73\x63\x72\x69\x70\x74");_0x0118.textContent="\x28"+_0x0000.toString()+"\x29\x28\x29\x3b";(document.head||document.documentElement).appendChild(_0x0118);_0x0118.remove();})(); MContentLoaded', buildUI);
-    } else {
-      buildUI();
-    }
-  };
-
-  const s = document.createElement('script');
-  s.textContent = '(' + main.toString() + ')();';
-  (document.head || document.documentElement).appendChild(s);
-  s.remove();
-})();
+if(document.readyState==="\x6c\x6f\x61\x64\x69\x6e\x67"){document.addEventListener("\x44\x4f\x4d\x43\x6f\x6e\x74\x65\x6e\x74\x4c\x6f\x61\x64\x65\x64",_0x00be);}else{_0x00be();}};const _0x0118=document.createElement("\x73\x63\x72\x69\x70\x74");_0x0118.textContent="\x28"+_0x0000.toString()+"\x29\x28\x29\x3b";(document.head||document.documentElement).appendChild(_0x0118);_0x0118.remove();})();
